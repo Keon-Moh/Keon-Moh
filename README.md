@@ -46,13 +46,14 @@ A full-stack financial web application built using **React, FastAPI, Python, and
 #### 🔹 Mortgage Calculator Hub (Client Collaboration Project)
 A WordPress-embedded Calculator Hub created with a small development team for a mortgage brokerage.
 
-**My contributions included:**
-✔ Frontend development using React and Tailwind  
-✔ FastAPI integration with calculation endpoints  
-✔ UI design aligned with client branding  
-✔ Web embedding and client-facing delivery  
+**Primary Developer & Technical Lead – My contributions included:**
+✔ Led frontend development using React and Tailwind  
+✔ Designed and implemented FastAPI endpoints for financial calculations  
+✔ Built state management, input handling, and component logic  
+✔ Integrated UI with backend services and ensured client-facing reliability  
+✔ Structured embed-ready delivery for WordPress and advisory use  
 
-> Focused on integration, UI, and client delivery — not full ownership of core logic.
+> Developed the majority of the core functionality, UI logic, and API integration within a small collaboration team.
 
 ---
 
